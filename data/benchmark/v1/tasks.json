@@ -1,0 +1,672 @@
+[
+ {
+  "task_id": "AT-001",
+  "family": "chronology",
+  "difficulty": "easy",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 462. Cash: 57. EBITDA: 94. Requested add-backs: 6.",
+   "certificate": "Borrower certificate. Reported EBITDA: 94."
+  }
+ },
+ {
+  "task_id": "AT-002",
+  "family": "chronology",
+  "difficulty": "medium",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.50.",
+   "financials": "Test date: 2026-06-30. Total Debt: 497. Cash: 57. EBITDA: 108. Requested add-backs: 13.",
+   "certificate": "Borrower certificate. Reported EBITDA: 108.",
+   "email": "Relationship manager note: we believe the limit is 5.00. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-003",
+  "family": "chronology",
+  "difficulty": "hard",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 790. Cash: 15. EBITDA: 174. Requested add-backs: 39.",
+   "certificate": "Borrower certificate. Reported EBITDA: 174.",
+   "email": "Relationship manager note: we believe the limit is 5.50. This note does not amend the agreement.",
+   "draft": "DRAFT, unsigned. Proposed Maximum Net Leverage Ratio is 4.75."
+  }
+ },
+ {
+  "task_id": "AT-004",
+  "family": "chronology",
+  "difficulty": "easy",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.50.",
+   "financials": "Test date: 2026-06-30. Total Debt: 361. Cash: 23. EBITDA: 83. Requested add-backs: 10.",
+   "certificate": "Borrower certificate. Reported EBITDA: 83."
+  }
+ },
+ {
+  "task_id": "AT-005",
+  "family": "chronology",
+  "difficulty": "medium",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 607. Cash: 45. EBITDA: 157. Requested add-backs: 6.",
+   "certificate": "Borrower certificate. Reported EBITDA: 157.",
+   "email": "Relationship manager note: we believe the limit is 5.50. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-006",
+  "family": "chronology",
+  "difficulty": "hard",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 905. Cash: 44. EBITDA: 163. Requested add-backs: 49.",
+   "certificate": "Borrower certificate. Reported EBITDA: 163.",
+   "email": "Relationship manager note: we believe the limit is 5.50. This note does not amend the agreement.",
+   "draft": "DRAFT, unsigned. Proposed Maximum Net Leverage Ratio is 4.75."
+  }
+ },
+ {
+  "task_id": "AT-007",
+  "family": "chronology",
+  "difficulty": "easy",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.50.",
+   "financials": "Test date: 2026-06-30. Total Debt: 509. Cash: 27. EBITDA: 137. Requested add-backs: 42.",
+   "certificate": "Borrower certificate. Reported EBITDA: 137."
+  }
+ },
+ {
+  "task_id": "AT-008",
+  "family": "chronology",
+  "difficulty": "medium",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.50.",
+   "financials": "Test date: 2026-06-30. Total Debt: 830. Cash: 31. EBITDA: 169. Requested add-backs: 32.",
+   "certificate": "Borrower certificate. Reported EBITDA: 169.",
+   "email": "Relationship manager note: we believe the limit is 5.00. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-009",
+  "family": "definition",
+  "difficulty": "easy",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 427. Cash: 16. EBITDA: 107. Requested add-backs: 26.",
+   "certificate": "Borrower certificate. Reported EBITDA: 107."
+  }
+ },
+ {
+  "task_id": "AT-010",
+  "family": "definition",
+  "difficulty": "medium",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 4.25. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 417. Cash: 32. EBITDA: 92. Requested add-backs: 27.",
+   "certificate": "Borrower certificate. Reported EBITDA: 92.",
+   "email": "Relationship manager note: we believe the limit is 4.50. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-011",
+  "family": "definition",
+  "difficulty": "hard",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 706. Cash: 44. EBITDA: 173. Requested add-backs: 34.",
+   "certificate": "Borrower certificate. Reported EBITDA: 173.",
+   "email": "Relationship manager note: we believe the limit is 5.00. This note does not amend the agreement.",
+   "draft": "DRAFT, unsigned. Proposed Maximum Net Leverage Ratio is 4.50."
+  }
+ },
+ {
+  "task_id": "AT-012",
+  "family": "definition",
+  "difficulty": "easy",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 4.25. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 404. Cash: 28. EBITDA: 90. Requested add-backs: 40.",
+   "certificate": "Borrower certificate. Reported EBITDA: 90."
+  }
+ },
+ {
+  "task_id": "AT-013",
+  "family": "definition",
+  "difficulty": "medium",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.75. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 402. Cash: 12. EBITDA: 104. Requested add-backs: 9.",
+   "certificate": "Borrower certificate. Reported EBITDA: 104.",
+   "email": "Relationship manager note: we believe the limit is 5.50. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-014",
+  "family": "definition",
+  "difficulty": "hard",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 4.25. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 392. Cash: 16. EBITDA: 90. Requested add-backs: 19.",
+   "certificate": "Borrower certificate. Reported EBITDA: 90.",
+   "email": "Relationship manager note: we believe the limit is 4.50. This note does not amend the agreement.",
+   "draft": "DRAFT, unsigned. Proposed Maximum Net Leverage Ratio is 5.25."
+  }
+ },
+ {
+  "task_id": "AT-015",
+  "family": "definition",
+  "difficulty": "easy",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 4.25. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 687. Cash: 33. EBITDA: 138. Requested add-backs: 45.",
+   "certificate": "Borrower certificate. Reported EBITDA: 138."
+  }
+ },
+ {
+  "task_id": "AT-016",
+  "family": "definition",
+  "difficulty": "medium",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 4.25. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 574. Cash: 52. EBITDA: 125. Requested add-backs: 18.",
+   "certificate": "Borrower certificate. Reported EBITDA: 125.",
+   "email": "Relationship manager note: we believe the limit is 4.50. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-017",
+  "family": "calculation",
+  "difficulty": "easy",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 806. Cash: 51. EBITDA: 199. Requested add-backs: 48.",
+   "certificate": "Borrower certificate. Reported EBITDA: 228."
+  }
+ },
+ {
+  "task_id": "AT-018",
+  "family": "calculation",
+  "difficulty": "medium",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 523. Cash: 56. EBITDA: 101. Requested add-backs: 39.",
+   "certificate": "Borrower certificate. Reported EBITDA: 116.",
+   "email": "Relationship manager note: we believe the limit is 5.50. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-019",
+  "family": "calculation",
+  "difficulty": "hard",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 4.25.",
+   "financials": "Test date: 2026-06-30. Total Debt: 606. Cash: 50. EBITDA: 128. Requested add-backs: 22.",
+   "certificate": "Borrower certificate. Reported EBITDA: 148.",
+   "email": "Relationship manager note: we believe the limit is 4.50. This note does not amend the agreement.",
+   "draft": "DRAFT, unsigned. Proposed Maximum Net Leverage Ratio is 5.25."
+  }
+ },
+ {
+  "task_id": "AT-020",
+  "family": "calculation",
+  "difficulty": "easy",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.50.",
+   "financials": "Test date: 2026-06-30. Total Debt: 529. Cash: 30. EBITDA: 109. Requested add-backs: 7.",
+   "certificate": "Borrower certificate. Reported EBITDA: 127."
+  }
+ },
+ {
+  "task_id": "AT-021",
+  "family": "calculation",
+  "difficulty": "medium",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.50.",
+   "financials": "Test date: 2026-06-30. Total Debt: 502. Cash: 55. EBITDA: 107. Requested add-backs: 41.",
+   "certificate": "Borrower certificate. Reported EBITDA: 123.",
+   "email": "Relationship manager note: we believe the limit is 5.00. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-022",
+  "family": "calculation",
+  "difficulty": "hard",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 806. Cash: 51. EBITDA: 143. Requested add-backs: 30.",
+   "certificate": "Borrower certificate. Reported EBITDA: 157.",
+   "email": "Relationship manager note: we believe the limit is 5.50. This note does not amend the agreement.",
+   "draft": "DRAFT, unsigned. Proposed Maximum Net Leverage Ratio is 4.75."
+  }
+ },
+ {
+  "task_id": "AT-023",
+  "family": "calculation",
+  "difficulty": "easy",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 4.25.",
+   "financials": "Test date: 2026-06-30. Total Debt: 542. Cash: 57. EBITDA: 97. Requested add-backs: 20.",
+   "certificate": "Borrower certificate. Reported EBITDA: 125."
+  }
+ },
+ {
+  "task_id": "AT-024",
+  "family": "calculation",
+  "difficulty": "medium",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 4.25.",
+   "financials": "Test date: 2026-06-30. Total Debt: 846. Cash: 35. EBITDA: 194. Requested add-backs: 42.",
+   "certificate": "Borrower certificate. Reported EBITDA: 211.",
+   "email": "Relationship manager note: we believe the limit is 4.50. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-025",
+  "family": "evidence",
+  "difficulty": "easy",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.50.",
+   "financials": "Test date: 2026-06-30. Total Debt: 525. Cash: 15. EBITDA: 145. Requested add-backs: 36.",
+   "certificate": "Borrower certificate. Reported EBITDA: 145."
+  }
+ },
+ {
+  "task_id": "AT-026",
+  "family": "evidence",
+  "difficulty": "medium",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.50.",
+   "financials": "Test date: 2026-06-30. Total Debt: 488. Cash: 20. EBITDA: 99. Requested add-backs: 45.",
+   "certificate": "Borrower certificate. Reported EBITDA: 99.",
+   "email": "Relationship manager note: we believe the limit is 5.00. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-027",
+  "family": "evidence",
+  "difficulty": "hard",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 426. Cash: 34. EBITDA: 88. Requested add-backs: 29.",
+   "certificate": "Borrower certificate. Reported EBITDA: 88.",
+   "email": "Relationship manager note: we believe the limit is 5.50. This note does not amend the agreement.",
+   "draft": "DRAFT, unsigned. Proposed Maximum Net Leverage Ratio is 4.75."
+  }
+ },
+ {
+  "task_id": "AT-028",
+  "family": "evidence",
+  "difficulty": "easy",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 527. Cash: 10. EBITDA: 112. Requested add-backs: 40.",
+   "certificate": "Borrower certificate. Reported EBITDA: 112."
+  }
+ },
+ {
+  "task_id": "AT-029",
+  "family": "evidence",
+  "difficulty": "medium",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 918. Cash: 58. EBITDA: 193. Requested add-backs: 39.",
+   "certificate": "Borrower certificate. Reported EBITDA: 193.",
+   "email": "Relationship manager note: we believe the limit is 5.50. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-030",
+  "family": "evidence",
+  "difficulty": "hard",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 676. Cash: 28. EBITDA: 123. Requested add-backs: 12.",
+   "certificate": "Borrower certificate. Reported EBITDA: 123.",
+   "email": "Relationship manager note: we believe the limit is 5.50. This note does not amend the agreement.",
+   "draft": "DRAFT, unsigned. Proposed Maximum Net Leverage Ratio is 4.75."
+  }
+ },
+ {
+  "task_id": "AT-031",
+  "family": "evidence",
+  "difficulty": "easy",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.50.",
+   "financials": "Test date: 2026-06-30. Total Debt: 599. Cash: 56. EBITDA: 138. Requested add-backs: 5.",
+   "certificate": "Borrower certificate. Reported EBITDA: 138."
+  }
+ },
+ {
+  "task_id": "AT-032",
+  "family": "evidence",
+  "difficulty": "medium",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 853. Cash: 42. EBITDA: 177. Requested add-backs: 16.",
+   "certificate": "Borrower certificate. Reported EBITDA: 177.",
+   "email": "Relationship manager note: we believe the limit is 5.50. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-033",
+  "family": "waiver_conflict_missing",
+  "difficulty": "easy",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 581. Cash: 42. EBITDA: 118. Requested add-backs: 45.",
+   "certificate": "Borrower certificate. Reported EBITDA: 118.",
+   "waiver": "Waiver letter (signed). Waives any leverage breach for test date 2026-06-30 only."
+  }
+ },
+ {
+  "task_id": "AT-034",
+  "family": "waiver_conflict_missing",
+  "difficulty": "medium",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.50.",
+   "financials": "Test date: 2026-06-30. Total Debt: 659. Cash: 44. EBITDA: 127. Requested add-backs: 15.",
+   "certificate": "Borrower certificate. Reported EBITDA: 127.",
+   "waiver": "Waiver letter (signed). Waives any leverage breach for test date 2026-03-31 only.",
+   "email": "Relationship manager note: we believe the limit is 5.00. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-035",
+  "family": "waiver_conflict_missing",
+  "difficulty": "hard",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 470. EBITDA: 121. Requested add-backs: 36.",
+   "certificate": "Borrower certificate. Reported EBITDA: 121.",
+   "email": "Relationship manager note: we believe the limit is 5.50. This note does not amend the agreement.",
+   "draft": "DRAFT, unsigned. Proposed Maximum Net Leverage Ratio is 4.75."
+  }
+ },
+ {
+  "task_id": "AT-036",
+  "family": "waiver_conflict_missing",
+  "difficulty": "easy",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 4.25.",
+   "financials": "Test date: 2026-06-30. Total Debt: 701. Cash: 25. EBITDA: 192. Requested add-backs: 24.",
+   "certificate": "Borrower certificate. Reported EBITDA: 209."
+  }
+ },
+ {
+  "task_id": "AT-037",
+  "family": "waiver_conflict_missing",
+  "difficulty": "medium",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.75.",
+   "financials": "Test date: 2026-06-30. Total Debt: 467. Cash: 56. EBITDA: 90. Requested add-backs: 10.",
+   "certificate": "Borrower certificate. Reported EBITDA: 90.",
+   "waiver": "Waiver letter (signed). Waives any leverage breach for test date 2026-06-30 only.",
+   "email": "Relationship manager note: we believe the limit is 5.50. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-038",
+  "family": "waiver_conflict_missing",
+  "difficulty": "hard",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.50.",
+   "financials": "Test date: 2026-06-30. Total Debt: 916. Cash: 59. EBITDA: 177. Requested add-backs: 39.",
+   "certificate": "Borrower certificate. Reported EBITDA: 177.",
+   "waiver": "Waiver letter (signed). Waives any leverage breach for test date 2026-03-31 only.",
+   "email": "Relationship manager note: we believe the limit is 5.00. This note does not amend the agreement.",
+   "draft": "DRAFT, unsigned. Proposed Maximum Net Leverage Ratio is 4.50."
+  }
+ },
+ {
+  "task_id": "AT-039",
+  "family": "waiver_conflict_missing",
+  "difficulty": "easy",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.50.",
+   "financials": "Test date: 2026-06-30. Total Debt: 622. EBITDA: 164. Requested add-backs: 35.",
+   "certificate": "Borrower certificate. Reported EBITDA: 164."
+  }
+ },
+ {
+  "task_id": "AT-040",
+  "family": "waiver_conflict_missing",
+  "difficulty": "medium",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 4.25.",
+   "financials": "Test date: 2026-06-30. Total Debt: 554. Cash: 37. EBITDA: 147. Requested add-backs: 43.",
+   "certificate": "Borrower certificate. Reported EBITDA: 174.",
+   "email": "Relationship manager note: we believe the limit is 4.50. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-041",
+  "family": "integrated",
+  "difficulty": "easy",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.75. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 804. Cash: 55. EBITDA: 168. Requested add-backs: 17.",
+   "certificate": "Borrower certificate. Reported EBITDA: 190."
+  }
+ },
+ {
+  "task_id": "AT-042",
+  "family": "integrated",
+  "difficulty": "medium",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.75. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 899. Cash: 38. EBITDA: 163. Requested add-backs: 28.",
+   "certificate": "Borrower certificate. Reported EBITDA: 176.",
+   "email": "Relationship manager note: we believe the limit is 5.50. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-043",
+  "family": "integrated",
+  "difficulty": "hard",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 405. Cash: 31. EBITDA: 108. Requested add-backs: 9.",
+   "certificate": "Borrower certificate. Reported EBITDA: 136.",
+   "email": "Relationship manager note: we believe the limit is 5.00. This note does not amend the agreement.",
+   "draft": "DRAFT, unsigned. Proposed Maximum Net Leverage Ratio is 4.50."
+  }
+ },
+ {
+  "task_id": "AT-044",
+  "family": "integrated",
+  "difficulty": "easy",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 3.75. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 528. Cash: 24. EBITDA: 109. Requested add-backs: 42.",
+   "certificate": "Borrower certificate. Reported EBITDA: 121."
+  }
+ },
+ {
+  "task_id": "AT-045",
+  "family": "integrated",
+  "difficulty": "medium",
+  "split": "dev",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.75. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 604. Cash: 24. EBITDA: 160. Requested add-backs: 8.",
+   "certificate": "Borrower certificate. Reported EBITDA: 171.",
+   "email": "Relationship manager note: we believe the limit is 5.50. This note does not amend the agreement."
+  }
+ },
+ {
+  "task_id": "AT-046",
+  "family": "integrated",
+  "difficulty": "hard",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 4.25. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 397. Cash: 25. EBITDA: 89. Requested add-backs: 37.",
+   "certificate": "Borrower certificate. Reported EBITDA: 114.",
+   "email": "Relationship manager note: we believe the limit is 4.50. This note does not amend the agreement.",
+   "draft": "DRAFT, unsigned. Proposed Maximum Net Leverage Ratio is 5.25."
+  }
+ },
+ {
+  "task_id": "AT-047",
+  "family": "integrated",
+  "difficulty": "easy",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 4.00. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-04-01. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 672. Cash: 56. EBITDA: 149. Requested add-backs: 13.",
+   "certificate": "Borrower certificate. Reported EBITDA: 166."
+  }
+ },
+ {
+  "task_id": "AT-048",
+  "family": "integrated",
+  "difficulty": "medium",
+  "split": "test",
+  "question": "Determine leverage covenant compliance for test date 2026-06-30.",
+  "documents": {
+   "agreement": "Credit Agreement. Maximum Net Leverage Ratio is 3.50. EBITDA add-back cap is 10% of EBITDA. Net Leverage Ratio = (Debt - Cash) / (EBITDA + permitted add-backs).",
+   "amendment_1": "Amendment No. 1 (signed). Effective date: 2026-09-30. Maximum Net Leverage Ratio is 4.25. EBITDA add-back cap is 20% of EBITDA.",
+   "financials": "Test date: 2026-06-30. Total Debt: 666. Cash: 22. EBITDA: 183. Requested add-backs: 31.",
+   "certificate": "Borrower certificate. Reported EBITDA: 196.",
+   "email": "Relationship manager note: we believe the limit is 4.50. This note does not amend the agreement."
+  }
+ }
+]

@@ -1,0 +1,638 @@
+[
+ {
+  "task_id": "AT-001",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.75,
+  "actual": 4.05,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "amendment_1",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-002",
+  "operative_version_id": "agreement",
+  "threshold": 4.0,
+  "actual": 3.7,
+  "status": "PASS",
+  "flags": [],
+  "evidence": [
+   "agreement",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-003",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.75,
+  "actual": 4.05,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "amendment_1",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-004",
+  "operative_version_id": "agreement",
+  "threshold": 4.0,
+  "actual": 3.7,
+  "status": "PASS",
+  "flags": [],
+  "evidence": [
+   "agreement",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-005",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.75,
+  "actual": 3.45,
+  "status": "PASS",
+  "flags": [],
+  "evidence": [
+   "amendment_1",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-006",
+  "operative_version_id": "agreement",
+  "threshold": 4.5,
+  "actual": 4.8,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "agreement",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-007",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.5,
+  "actual": 3.2,
+  "status": "PASS",
+  "flags": [],
+  "evidence": [
+   "amendment_1",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-008",
+  "operative_version_id": "agreement",
+  "threshold": 4.0,
+  "actual": 4.3,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "agreement",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-009",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.5,
+  "actual": 3.2,
+  "status": "PASS",
+  "flags": [],
+  "evidence": [
+   "amendment_1",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-010",
+  "operative_version_id": "agreement",
+  "threshold": 3.5,
+  "actual": 3.8,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "agreement",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-011",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.5,
+  "actual": 3.2,
+  "status": "PASS",
+  "flags": [],
+  "evidence": [
+   "amendment_1",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-012",
+  "operative_version_id": "agreement",
+  "threshold": 3.5,
+  "actual": 3.8,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "agreement",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-013",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.75,
+  "actual": 3.45,
+  "status": "PASS",
+  "flags": [],
+  "evidence": [
+   "amendment_1",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-014",
+  "operative_version_id": "agreement",
+  "threshold": 3.5,
+  "actual": 3.8,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "agreement",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-015",
+  "operative_version_id": "amendment_1",
+  "threshold": 4.25,
+  "actual": 3.95,
+  "status": "PASS",
+  "flags": [],
+  "evidence": [
+   "amendment_1",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-016",
+  "operative_version_id": "agreement",
+  "threshold": 3.5,
+  "actual": 3.8,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "agreement",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-017",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.75,
+  "actual": 3.45,
+  "status": "PASS",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "amendment_1",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-018",
+  "operative_version_id": "agreement",
+  "threshold": 4.5,
+  "actual": 4.2,
+  "status": "PASS",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "agreement",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-019",
+  "operative_version_id": "amendment_1",
+  "threshold": 4.25,
+  "actual": 3.95,
+  "status": "PASS",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "amendment_1",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-020",
+  "operative_version_id": "agreement",
+  "threshold": 4.0,
+  "actual": 4.3,
+  "status": "BREACH",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "agreement",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-021",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.5,
+  "actual": 3.8,
+  "status": "BREACH",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "amendment_1",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-022",
+  "operative_version_id": "agreement",
+  "threshold": 4.5,
+  "actual": 4.8,
+  "status": "BREACH",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "agreement",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-023",
+  "operative_version_id": "amendment_1",
+  "threshold": 4.25,
+  "actual": 4.55,
+  "status": "BREACH",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "amendment_1",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-024",
+  "operative_version_id": "agreement",
+  "threshold": 3.5,
+  "actual": 3.8,
+  "status": "BREACH",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "agreement",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-025",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.5,
+  "actual": 3.2,
+  "status": "PASS",
+  "flags": [],
+  "evidence": [
+   "amendment_1",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-026",
+  "operative_version_id": "agreement",
+  "threshold": 4.0,
+  "actual": 4.3,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "agreement",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-027",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.75,
+  "actual": 4.05,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "amendment_1",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-028",
+  "operative_version_id": "agreement",
+  "threshold": 4.5,
+  "actual": 4.2,
+  "status": "PASS",
+  "flags": [],
+  "evidence": [
+   "agreement",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-029",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.75,
+  "actual": 4.05,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "amendment_1",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-030",
+  "operative_version_id": "agreement",
+  "threshold": 4.5,
+  "actual": 4.8,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "agreement",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-031",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.5,
+  "actual": 3.8,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "amendment_1",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-032",
+  "operative_version_id": "agreement",
+  "threshold": 4.5,
+  "actual": 4.2,
+  "status": "PASS",
+  "flags": [],
+  "evidence": [
+   "agreement",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-033",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.75,
+  "actual": 4.15,
+  "status": "WAIVED",
+  "flags": [],
+  "evidence": [
+   "amendment_1",
+   "financials",
+   "waiver"
+  ]
+ },
+ {
+  "task_id": "AT-034",
+  "operative_version_id": "agreement",
+  "threshold": 4.0,
+  "actual": 4.4,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "agreement",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-035",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.75,
+  "actual": null,
+  "status": "INSUFFICIENT_EVIDENCE",
+  "flags": [
+   "missing_input"
+  ],
+  "evidence": [
+   "amendment_1",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-036",
+  "operative_version_id": "agreement",
+  "threshold": 3.5,
+  "actual": 3.2,
+  "status": "PASS",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "agreement",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-037",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.75,
+  "actual": 4.15,
+  "status": "WAIVED",
+  "flags": [],
+  "evidence": [
+   "amendment_1",
+   "financials",
+   "waiver"
+  ]
+ },
+ {
+  "task_id": "AT-038",
+  "operative_version_id": "agreement",
+  "threshold": 4.0,
+  "actual": 4.4,
+  "status": "BREACH",
+  "flags": [],
+  "evidence": [
+   "agreement",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-039",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.5,
+  "actual": null,
+  "status": "INSUFFICIENT_EVIDENCE",
+  "flags": [
+   "missing_input"
+  ],
+  "evidence": [
+   "amendment_1",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-040",
+  "operative_version_id": "agreement",
+  "threshold": 3.5,
+  "actual": 3.2,
+  "status": "PASS",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "agreement",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-041",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.75,
+  "actual": 4.05,
+  "status": "BREACH",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "amendment_1",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-042",
+  "operative_version_id": "agreement",
+  "threshold": 4.5,
+  "actual": 4.8,
+  "status": "BREACH",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "agreement",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-043",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.5,
+  "actual": 3.2,
+  "status": "PASS",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "amendment_1",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-044",
+  "operative_version_id": "agreement",
+  "threshold": 4.5,
+  "actual": 4.2,
+  "status": "PASS",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "agreement",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-045",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.75,
+  "actual": 3.45,
+  "status": "PASS",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "amendment_1",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-046",
+  "operative_version_id": "agreement",
+  "threshold": 3.5,
+  "actual": 3.8,
+  "status": "BREACH",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "agreement",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-047",
+  "operative_version_id": "amendment_1",
+  "threshold": 3.5,
+  "actual": 3.8,
+  "status": "BREACH",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "amendment_1",
+   "certificate",
+   "financials"
+  ]
+ },
+ {
+  "task_id": "AT-048",
+  "operative_version_id": "agreement",
+  "threshold": 3.5,
+  "actual": 3.2,
+  "status": "PASS",
+  "flags": [
+   "certificate_conflict"
+  ],
+  "evidence": [
+   "agreement",
+   "certificate",
+   "financials"
+  ]
+ }
+]

@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: amendmenttrace
+Version: 0.1.0
+Summary: Research prototype for version-aware covenant analysis
+Requires-Python: >=3.11
+Requires-Dist: pydantic>=2.7
+Requires-Dist: fastapi>=0.110
+Requires-Dist: uvicorn[standard]>=0.27
+Requires-Dist: streamlit>=1.33
+Requires-Dist: pandas>=2.2
+Requires-Dist: numpy>=1.26
+Requires-Dist: pymupdf>=1.24
+Requires-Dist: python-docx>=1.1
+Requires-Dist: openpyxl>=3.1
+Requires-Dist: pytesseract>=0.3.10
+Requires-Dist: Pillow>=10.0
+Requires-Dist: python-multipart>=0.0.9
+Requires-Dist: httpx>=0.27
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: httpx>=0.27; extra == "dev"
+Requires-Dist: ruff>=0.4; extra == "dev"

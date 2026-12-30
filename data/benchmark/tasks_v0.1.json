@@ -1,0 +1,1206 @@
+{
+  "schema_version": "0.1",
+  "notice": "48 task shells; not populated or validated ground truth",
+  "tasks": [
+    {
+      "task_id": "AT-001",
+      "category": "document_understanding",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-001",
+        "documents": [],
+        "question": "Synthetic document understanding task 1; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-002",
+      "category": "document_understanding",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-002",
+        "documents": [],
+        "question": "Synthetic document understanding task 2; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-003",
+      "category": "document_understanding",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-003",
+        "documents": [],
+        "question": "Synthetic document understanding task 3; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-004",
+      "category": "document_understanding",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-004",
+        "documents": [],
+        "question": "Synthetic document understanding task 4; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-005",
+      "category": "document_understanding",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-005",
+        "documents": [],
+        "question": "Synthetic document understanding task 5; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-006",
+      "category": "document_understanding",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-006",
+        "documents": [],
+        "question": "Synthetic document understanding task 6; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-007",
+      "category": "amendment_interpretation",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-007",
+        "documents": [],
+        "question": "Synthetic amendment interpretation task 1; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-008",
+      "category": "amendment_interpretation",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-008",
+        "documents": [],
+        "question": "Synthetic amendment interpretation task 2; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-009",
+      "category": "amendment_interpretation",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-009",
+        "documents": [],
+        "question": "Synthetic amendment interpretation task 3; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-010",
+      "category": "amendment_interpretation",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-010",
+        "documents": [],
+        "question": "Synthetic amendment interpretation task 4; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-011",
+      "category": "amendment_interpretation",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-011",
+        "documents": [],
+        "question": "Synthetic amendment interpretation task 5; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-012",
+      "category": "amendment_interpretation",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-012",
+        "documents": [],
+        "question": "Synthetic amendment interpretation task 6; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-013",
+      "category": "financial_calculation",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-013",
+        "documents": [],
+        "question": "Synthetic financial calculation task 1; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-014",
+      "category": "financial_calculation",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-014",
+        "documents": [],
+        "question": "Synthetic financial calculation task 2; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-015",
+      "category": "financial_calculation",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-015",
+        "documents": [],
+        "question": "Synthetic financial calculation task 3; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-016",
+      "category": "financial_calculation",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-016",
+        "documents": [],
+        "question": "Synthetic financial calculation task 4; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-017",
+      "category": "financial_calculation",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-017",
+        "documents": [],
+        "question": "Synthetic financial calculation task 5; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-018",
+      "category": "financial_calculation",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-018",
+        "documents": [],
+        "question": "Synthetic financial calculation task 6; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-019",
+      "category": "evidence_retrieval",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-019",
+        "documents": [],
+        "question": "Synthetic evidence retrieval task 1; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-020",
+      "category": "evidence_retrieval",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-020",
+        "documents": [],
+        "question": "Synthetic evidence retrieval task 2; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-021",
+      "category": "evidence_retrieval",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-021",
+        "documents": [],
+        "question": "Synthetic evidence retrieval task 3; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-022",
+      "category": "evidence_retrieval",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-022",
+        "documents": [],
+        "question": "Synthetic evidence retrieval task 4; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-023",
+      "category": "evidence_retrieval",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-023",
+        "documents": [],
+        "question": "Synthetic evidence retrieval task 5; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-024",
+      "category": "evidence_retrieval",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-024",
+        "documents": [],
+        "question": "Synthetic evidence retrieval task 6; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-025",
+      "category": "conflicting_information",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-025",
+        "documents": [],
+        "question": "Synthetic conflicting information task 1; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-026",
+      "category": "conflicting_information",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-026",
+        "documents": [],
+        "question": "Synthetic conflicting information task 2; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-027",
+      "category": "conflicting_information",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-027",
+        "documents": [],
+        "question": "Synthetic conflicting information task 3; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-028",
+      "category": "conflicting_information",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-028",
+        "documents": [],
+        "question": "Synthetic conflicting information task 4; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-029",
+      "category": "conflicting_information",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-029",
+        "documents": [],
+        "question": "Synthetic conflicting information task 5; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-030",
+      "category": "conflicting_information",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-030",
+        "documents": [],
+        "question": "Synthetic conflicting information task 6; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-031",
+      "category": "missing_information",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-031",
+        "documents": [],
+        "question": "Synthetic missing information task 1; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-032",
+      "category": "missing_information",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-032",
+        "documents": [],
+        "question": "Synthetic missing information task 2; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-033",
+      "category": "missing_information",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-033",
+        "documents": [],
+        "question": "Synthetic missing information task 3; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-034",
+      "category": "missing_information",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-034",
+        "documents": [],
+        "question": "Synthetic missing information task 4; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-035",
+      "category": "missing_information",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-035",
+        "documents": [],
+        "question": "Synthetic missing information task 5; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-036",
+      "category": "missing_information",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-036",
+        "documents": [],
+        "question": "Synthetic missing information task 6; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-037",
+      "category": "compliance_reasoning",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-037",
+        "documents": [],
+        "question": "Synthetic compliance reasoning task 1; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-038",
+      "category": "compliance_reasoning",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-038",
+        "documents": [],
+        "question": "Synthetic compliance reasoning task 2; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-039",
+      "category": "compliance_reasoning",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-039",
+        "documents": [],
+        "question": "Synthetic compliance reasoning task 3; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-040",
+      "category": "compliance_reasoning",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-040",
+        "documents": [],
+        "question": "Synthetic compliance reasoning task 4; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-041",
+      "category": "compliance_reasoning",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-041",
+        "documents": [],
+        "question": "Synthetic compliance reasoning task 5; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-042",
+      "category": "compliance_reasoning",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-042",
+        "documents": [],
+        "question": "Synthetic compliance reasoning task 6; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-043",
+      "category": "multi_document_reasoning",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-043",
+        "documents": [],
+        "question": "Synthetic multi document reasoning task 1; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-044",
+      "category": "multi_document_reasoning",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-044",
+        "documents": [],
+        "question": "Synthetic multi document reasoning task 2; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-045",
+      "category": "multi_document_reasoning",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-045",
+        "documents": [],
+        "question": "Synthetic multi document reasoning task 3; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-046",
+      "category": "multi_document_reasoning",
+      "difficulty": "easy",
+      "input": {
+        "case_id": "SYN-046",
+        "documents": [],
+        "question": "Synthetic multi document reasoning task 4; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-047",
+      "category": "multi_document_reasoning",
+      "difficulty": "medium",
+      "input": {
+        "case_id": "SYN-047",
+        "documents": [],
+        "question": "Synthetic multi document reasoning task 5; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    },
+    {
+      "task_id": "AT-048",
+      "category": "multi_document_reasoning",
+      "difficulty": "hard",
+      "input": {
+        "case_id": "SYN-048",
+        "documents": [],
+        "question": "Synthetic multi document reasoning task 6; populate source documents before evaluation."
+      },
+      "gold": {
+        "expected_status": "UNANNOTATED",
+        "expected_answer": null,
+        "evidence": [],
+        "review_state": "requires_human_annotation"
+      },
+      "scoring": {
+        "automated_fields": [
+          "status",
+          "operative_version_id",
+          "actual"
+        ],
+        "human_review_required": true
+      },
+      "synthetic": true
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "task_id": "AT-EXAMPLE-001",
+  "family": "contract_chronology",
+  "difficulty": "medium",
+  "scenario_id": "SYNTH-001",
+  "seed": 101,
+  "visible_documents": [
+    {
+      "document_id": "DOC-001",
+      "type": "credit_agreement",
+      "date": "2024-01-01",
+      "pages": [
+        {
+          "page": 1,
+          "text": "FICTIONAL SAMPLE: leverage covenant maximum 3.50x, effective 2024-01-01."
+        }
+      ]
+    },
+    {
+      "document_id": "DOC-002",
+      "type": "amendment",
+      "date": "2025-02-01",
+      "pages": [
+        {
+          "page": 1,
+          "text": "FICTIONAL SAMPLE: clause amended to 3.00x effective 2025-01-01."
+        }
+      ]
+    }
+  ],
+  "question": {
+    "test_date": "2025-03-31",
+    "required_outputs": [
+      "operative_version_id",
+      "threshold",
+      "evidence_refs",
+      "status"
+    ]
+  },
+  "hidden_ground_truth": {
+    "operative_version_id": "AMENDMENT-V1",
+    "threshold": "3.00",
+    "status": "PASS",
+    "evidence_refs": [
+      "SPAN-002"
+    ]
+  },
+  "grading": {
+    "numeric_tolerance": "0.0001",
+    "require_evidence_support": true,
+    "abstain_if_conflict": true
+  },
+  "review": {
+    "status": "template_only",
+    "expert_reviewed": false
+  }
+}
