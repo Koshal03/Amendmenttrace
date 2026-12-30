@@ -7,3 +7,5 @@ data/private/
 data/generated/
 reports/
 *.pyc
+
+*.egg-info/
